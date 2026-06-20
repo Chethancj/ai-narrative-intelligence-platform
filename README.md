@@ -250,3 +250,17 @@ Impact of AI on healthcare
 ## Disclaimer
 
 This project is intended for research and educational purposes. Credibility scores and narrative assessments are generated algorithmically and should not be treated as definitive judgments.
+
+## Screenshots
+
+### Dashboard
+
+![Dashboard](docs/dashboard.png)
+
+### Source Credibility Analysis
+
+![Credibility](docs/credibility-chart.png)
+
+### Executive Intelligence Report
+
+![Report](docs/intelligence-report.png)
